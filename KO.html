@@ -1,0 +1,46 @@
+
+<html lang="en">
+<head>
+<title>Happy Valentine's Day!</title>
+<style>
+    .heart {
+      position: absolute;
+      animation: float 5s infinite;
+    }
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+      100% { transform: translateY(0); }
+    }
+  </style>
+</head>
+<body bgcolor="#FFC0CB">
+<p align="middle">
+<FONT size="7"><font color="white">HAPPY VALENTINE'S DAY</font></font>
+<p></p>
+<p align="middle">
+<img src="WhatsApp Image 2.jpeg" width="400" height="350"/>
+<img src="WhatsApp Image 1.jpeg" width="400" height="350"/>
+<img src="WhatsApp Image 3.jpeg" width="400" height="350"/>
+</p>
+<P align="middle">
+<font size="5"><font face="Times New Roman"><font color="white">I want no one else to spend Valentines Day with me.No matter the distance or time apart I'll always keep you close to my heart🤍💋 Will you be my Valentine for today, tomorrow, and every day after that?❤️</font></font></font>
+</p>
+<p align="middle">
+<button onclick="alert('Yay! 😊')">Yes</button>
+<button onclick="alert('AHHH 😛😛😛')">YESSSSS</button>
+</p>
+<script>
+    for (let i = 0; i < 10; i++) {
+      let heart = document.createElement('div');
+      heart.className = 'heart';
+      heart.innerHTML = '❤️';
+      heart.style.left = Math.random() * 100 + '%';
+      heart.style.top = Math.random() * 100 + '%';
+      heart.style.fontSize = Math.random() * 20 + 20 +'px';
+	  heart.style.animationDuration=Math.random()*3+3+'s';
+	  document.body.appendChild(heart);
+	  }
+	  </script>
+</body>
+</html>
